@@ -83,6 +83,11 @@
       ]
     }
   ],
+  "scripts": [
+    {
+      "src": "/scripts/pendo-track-events.js"
+    }
+  ],
   "footerSocials": {
     "x": "https://x.com/mintlify",
     "github": "https://github.com/mintlify",
